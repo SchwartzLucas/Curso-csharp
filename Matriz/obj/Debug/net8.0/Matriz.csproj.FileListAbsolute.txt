@@ -1,0 +1,14 @@
+C:\Users\Lucas\source\repos\Matriz\bin\Debug\net8.0\Matriz.exe
+C:\Users\Lucas\source\repos\Matriz\bin\Debug\net8.0\Matriz.deps.json
+C:\Users\Lucas\source\repos\Matriz\bin\Debug\net8.0\Matriz.runtimeconfig.json
+C:\Users\Lucas\source\repos\Matriz\bin\Debug\net8.0\Matriz.dll
+C:\Users\Lucas\source\repos\Matriz\bin\Debug\net8.0\Matriz.pdb
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\Matriz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\Matriz.AssemblyInfoInputs.cache
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\Matriz.AssemblyInfo.cs
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\Matriz.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\Matriz.dll
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\refint\Matriz.dll
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\Matriz.pdb
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\Matriz.genruntimeconfig.cache
+C:\Users\Lucas\source\repos\Matriz\obj\Debug\net8.0\ref\Matriz.dll

@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\ArchiveProject\bin\Debug\ArchiveProject.exe.config
+C:\Users\Lucas\source\repos\ArchiveProject\bin\Debug\ArchiveProject.exe
+C:\Users\Lucas\source\repos\ArchiveProject\bin\Debug\ArchiveProject.pdb
+C:\Users\Lucas\source\repos\ArchiveProject\obj\Debug\ArchiveProject.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ArchiveProject\obj\Debug\ArchiveProject.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ArchiveProject\obj\Debug\ArchiveProject.exe
+C:\Users\Lucas\source\repos\ArchiveProject\obj\Debug\ArchiveProject.pdb
+C:\Users\Lucas\source\repos\ArchiveProject\obj\Debug\ArchiveProject.exe.config

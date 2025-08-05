@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\ExercicioHerancaPolimorfismo\bin\Debug\ExercicioHerancaPolimorfismo.exe.config
+C:\Users\Lucas\source\repos\ExercicioHerancaPolimorfismo\bin\Debug\ExercicioHerancaPolimorfismo.exe
+C:\Users\Lucas\source\repos\ExercicioHerancaPolimorfismo\bin\Debug\ExercicioHerancaPolimorfismo.pdb
+C:\Users\Lucas\source\repos\ExercicioHerancaPolimorfismo\obj\Debug\ExercicioHerancaPolimorfismo.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ExercicioHerancaPolimorfismo\obj\Debug\ExercicioHerancaPolimorfismo.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioHerancaPolimorfismo\obj\Debug\ExercicioHerancaPolimorfismo.exe
+C:\Users\Lucas\source\repos\ExercicioHerancaPolimorfismo\obj\Debug\ExercicioHerancaPolimorfismo.pdb
+C:\Users\Lucas\source\repos\ExercicioHerancaPolimorfismo\obj\Debug\ExercicioHerancaPolimorfismo.exe.config

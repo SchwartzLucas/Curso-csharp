@@ -1,0 +1,7 @@
+C:\Users\Lucas\source\repos\FileClass\bin\Debug\FileClass.exe.config
+C:\Users\Lucas\source\repos\FileClass\bin\Debug\FileClass.exe
+C:\Users\Lucas\source\repos\FileClass\bin\Debug\FileClass.pdb
+C:\Users\Lucas\source\repos\FileClass\obj\Debug\FileClass.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\FileClass\obj\Debug\FileClass.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\FileClass\obj\Debug\FileClass.exe
+C:\Users\Lucas\source\repos\FileClass\obj\Debug\FileClass.pdb

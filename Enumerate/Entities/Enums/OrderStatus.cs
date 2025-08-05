@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Enumerate.Entities.Enums {
+    enum OrderStatus : int {
+    
+       Pendingpayment = 0,
+       Processing = 1,
+       Shipping = 2,
+       Delivered = 3
+    }
+}

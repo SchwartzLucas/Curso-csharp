@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|c:\\users\\lucas\\source\\repos\\exercicioenumerate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|c:\\users\\lucas\\source\\repos\\exercicioenumerate\\entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|solutionrelative:entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|c:\\users\\lucas\\source\\repos\\exercicioenumerate\\entities\\hourcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|solutionrelative:entities\\hourcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|c:\\users\\lucas\\source\\repos\\exercicioenumerate\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|solutionrelative:entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|c:\\users\\lucas\\source\\repos\\exercicioenumerate\\entities\\enums\\workerlevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{383C63D4-165C-4AB5-8644-BC9EEE254BB5}|ExercicioEnumerate.csproj|solutionrelative:entities\\enums\\workerlevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HourContract.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Entities\\HourContract.cs",
+              "RelativeDocumentMoniker": "Entities\\HourContract.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Entities\\HourContract.cs",
+              "RelativeToolTip": "Entities\\HourContract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:30:39.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Entities\\Department.cs",
+              "RelativeToolTip": "Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:29:25.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Entities\\Worker.cs",
+              "RelativeDocumentMoniker": "Entities\\Worker.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Entities\\Worker.cs",
+              "RelativeToolTip": "Entities\\Worker.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBEAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:26:57.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkerLevel.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Entities\\Enums\\WorkerLevel.cs",
+              "RelativeDocumentMoniker": "Entities\\Enums\\WorkerLevel.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Entities\\Enums\\WorkerLevel.cs",
+              "RelativeToolTip": "Entities\\Enums\\WorkerLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:24:48.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioEnumerate\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwC0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:23:30.097Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

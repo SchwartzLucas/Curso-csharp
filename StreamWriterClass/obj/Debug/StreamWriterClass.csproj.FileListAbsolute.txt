@@ -1,0 +1,7 @@
+C:\Users\Lucas\source\repos\StreamWriterClass\bin\Debug\StreamWriterClass.exe.config
+C:\Users\Lucas\source\repos\StreamWriterClass\bin\Debug\StreamWriterClass.exe
+C:\Users\Lucas\source\repos\StreamWriterClass\bin\Debug\StreamWriterClass.pdb
+C:\Users\Lucas\source\repos\StreamWriterClass\obj\Debug\StreamWriterClass.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\StreamWriterClass\obj\Debug\StreamWriterClass.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\StreamWriterClass\obj\Debug\StreamWriterClass.exe
+C:\Users\Lucas\source\repos\StreamWriterClass\obj\Debug\StreamWriterClass.pdb

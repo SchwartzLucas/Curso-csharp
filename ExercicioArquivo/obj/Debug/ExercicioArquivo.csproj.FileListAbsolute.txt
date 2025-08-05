@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\ExercicioArquivo\bin\Debug\ExercicioArquivo.exe.config
+C:\Users\Lucas\source\repos\ExercicioArquivo\bin\Debug\ExercicioArquivo.exe
+C:\Users\Lucas\source\repos\ExercicioArquivo\bin\Debug\ExercicioArquivo.pdb
+C:\Users\Lucas\source\repos\ExercicioArquivo\obj\Debug\ExercicioArquivo.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ExercicioArquivo\obj\Debug\ExercicioArquivo.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioArquivo\obj\Debug\ExercicioArquivo.exe
+C:\Users\Lucas\source\repos\ExercicioArquivo\obj\Debug\ExercicioArquivo.pdb
+C:\Users\Lucas\source\repos\ExercicioArquivo\obj\Debug\ExercicioArquivo.exe.config

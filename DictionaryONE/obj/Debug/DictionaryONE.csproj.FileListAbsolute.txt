@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\DictionaryONE\bin\Debug\DictionaryONE.exe.config
+C:\Users\Lucas\source\repos\DictionaryONE\bin\Debug\DictionaryONE.exe
+C:\Users\Lucas\source\repos\DictionaryONE\bin\Debug\DictionaryONE.pdb
+C:\Users\Lucas\source\repos\DictionaryONE\obj\Debug\DictionaryONE.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\DictionaryONE\obj\Debug\DictionaryONE.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\DictionaryONE\obj\Debug\DictionaryONE.exe
+C:\Users\Lucas\source\repos\DictionaryONE\obj\Debug\DictionaryONE.pdb
+C:\Users\Lucas\source\repos\DictionaryONE\obj\Debug\DictionaryONE.exe.config

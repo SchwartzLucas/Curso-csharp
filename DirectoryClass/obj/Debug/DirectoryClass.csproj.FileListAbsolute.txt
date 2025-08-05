@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\DirectoryClass\bin\Debug\DirectoryClass.exe.config
+C:\Users\Lucas\source\repos\DirectoryClass\bin\Debug\DirectoryClass.exe
+C:\Users\Lucas\source\repos\DirectoryClass\bin\Debug\DirectoryClass.pdb
+C:\Users\Lucas\source\repos\DirectoryClass\obj\Debug\DirectoryClass.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\DirectoryClass\obj\Debug\DirectoryClass.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\DirectoryClass\obj\Debug\DirectoryClass.exe
+C:\Users\Lucas\source\repos\DirectoryClass\obj\Debug\DirectoryClass.pdb
+C:\Users\Lucas\source\repos\DirectoryClass\obj\Debug\DirectoryClass.exe.config

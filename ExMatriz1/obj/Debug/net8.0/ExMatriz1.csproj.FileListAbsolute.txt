@@ -1,0 +1,14 @@
+C:\Users\Lucas\source\repos\ExMatriz1\bin\Debug\net8.0\ExMatriz1.exe
+C:\Users\Lucas\source\repos\ExMatriz1\bin\Debug\net8.0\ExMatriz1.deps.json
+C:\Users\Lucas\source\repos\ExMatriz1\bin\Debug\net8.0\ExMatriz1.runtimeconfig.json
+C:\Users\Lucas\source\repos\ExMatriz1\bin\Debug\net8.0\ExMatriz1.dll
+C:\Users\Lucas\source\repos\ExMatriz1\bin\Debug\net8.0\ExMatriz1.pdb
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\ExMatriz1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\ExMatriz1.AssemblyInfoInputs.cache
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\ExMatriz1.AssemblyInfo.cs
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\ExMatriz1.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\ExMatriz1.dll
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\refint\ExMatriz1.dll
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\ExMatriz1.pdb
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\ExMatriz1.genruntimeconfig.cache
+C:\Users\Lucas\source\repos\ExMatriz1\obj\Debug\net8.0\ref\ExMatriz1.dll

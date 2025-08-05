@@ -1,0 +1,7 @@
+C:\Users\Lucas\source\repos\ExercicioConjuntos\bin\Debug\ExercicioConjuntos.exe.config
+C:\Users\Lucas\source\repos\ExercicioConjuntos\bin\Debug\ExercicioConjuntos.exe
+C:\Users\Lucas\source\repos\ExercicioConjuntos\bin\Debug\ExercicioConjuntos.pdb
+C:\Users\Lucas\source\repos\ExercicioConjuntos\obj\Debug\ExercicioConjuntos.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ExercicioConjuntos\obj\Debug\ExercicioConjuntos.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioConjuntos\obj\Debug\ExercicioConjuntos.exe
+C:\Users\Lucas\source\repos\ExercicioConjuntos\obj\Debug\ExercicioConjuntos.pdb

@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\FileStreamClass\bin\Debug\FileStreamClass.exe.config
+C:\Users\Lucas\source\repos\FileStreamClass\bin\Debug\FileStreamClass.exe
+C:\Users\Lucas\source\repos\FileStreamClass\bin\Debug\FileStreamClass.pdb
+C:\Users\Lucas\source\repos\FileStreamClass\obj\Debug\FileStreamClass.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\FileStreamClass\obj\Debug\FileStreamClass.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\FileStreamClass\obj\Debug\FileStreamClass.exe
+C:\Users\Lucas\source\repos\FileStreamClass\obj\Debug\FileStreamClass.pdb
+C:\Users\Lucas\source\repos\FileStreamClass\obj\Debug\FileStreamClass.exe.config

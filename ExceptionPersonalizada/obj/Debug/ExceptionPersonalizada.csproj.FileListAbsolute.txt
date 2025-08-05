@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\ExceptionPersonalizada\bin\Debug\ExceptionPersonalizada.exe.config
+C:\Users\Lucas\source\repos\ExceptionPersonalizada\bin\Debug\ExceptionPersonalizada.exe
+C:\Users\Lucas\source\repos\ExceptionPersonalizada\bin\Debug\ExceptionPersonalizada.pdb
+C:\Users\Lucas\source\repos\ExceptionPersonalizada\obj\Debug\ExceptionPersonalizada.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ExceptionPersonalizada\obj\Debug\ExceptionPersonalizada.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExceptionPersonalizada\obj\Debug\ExceptionPersonalizada.exe
+C:\Users\Lucas\source\repos\ExceptionPersonalizada\obj\Debug\ExceptionPersonalizada.pdb
+C:\Users\Lucas\source\repos\ExceptionPersonalizada\obj\Debug\ExceptionPersonalizada.exe.config

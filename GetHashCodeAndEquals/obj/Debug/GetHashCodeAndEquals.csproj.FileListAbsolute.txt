@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\GetHashCodeAndEquals\bin\Debug\GetHashCodeAndEquals.exe.config
+C:\Users\Lucas\source\repos\GetHashCodeAndEquals\bin\Debug\GetHashCodeAndEquals.exe
+C:\Users\Lucas\source\repos\GetHashCodeAndEquals\bin\Debug\GetHashCodeAndEquals.pdb
+C:\Users\Lucas\source\repos\GetHashCodeAndEquals\obj\Debug\GetHashCodeAndEquals.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\GetHashCodeAndEquals\obj\Debug\GetHashCodeAndEquals.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\GetHashCodeAndEquals\obj\Debug\GetHashCodeAndEquals.exe
+C:\Users\Lucas\source\repos\GetHashCodeAndEquals\obj\Debug\GetHashCodeAndEquals.pdb
+C:\Users\Lucas\source\repos\GetHashCodeAndEquals\obj\Debug\GetHashCodeAndEquals.exe.config

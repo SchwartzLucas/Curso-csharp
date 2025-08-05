@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\GenericsRestrissions\bin\Debug\GenericsRestrissions.exe.config
+C:\Users\Lucas\source\repos\GenericsRestrissions\bin\Debug\GenericsRestrissions.exe
+C:\Users\Lucas\source\repos\GenericsRestrissions\bin\Debug\GenericsRestrissions.pdb
+C:\Users\Lucas\source\repos\GenericsRestrissions\obj\Debug\GenericsRestrissions.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\GenericsRestrissions\obj\Debug\GenericsRestrissions.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\GenericsRestrissions\obj\Debug\GenericsRestrissions.exe
+C:\Users\Lucas\source\repos\GenericsRestrissions\obj\Debug\GenericsRestrissions.pdb
+C:\Users\Lucas\source\repos\GenericsRestrissions\obj\Debug\GenericsRestrissions.exe.config

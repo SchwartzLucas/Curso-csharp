@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\PathClass\bin\Debug\PathClass.exe.config
+C:\Users\Lucas\source\repos\PathClass\bin\Debug\PathClass.exe
+C:\Users\Lucas\source\repos\PathClass\bin\Debug\PathClass.pdb
+C:\Users\Lucas\source\repos\PathClass\obj\Debug\PathClass.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\PathClass\obj\Debug\PathClass.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\PathClass\obj\Debug\PathClass.exe
+C:\Users\Lucas\source\repos\PathClass\obj\Debug\PathClass.pdb
+C:\Users\Lucas\source\repos\PathClass\obj\Debug\PathClass.exe.config

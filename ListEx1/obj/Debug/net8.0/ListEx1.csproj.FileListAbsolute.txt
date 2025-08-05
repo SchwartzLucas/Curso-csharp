@@ -1,0 +1,14 @@
+C:\Users\Lucas\source\repos\ListEx1\bin\Debug\net8.0\ListEx1.exe
+C:\Users\Lucas\source\repos\ListEx1\bin\Debug\net8.0\ListEx1.deps.json
+C:\Users\Lucas\source\repos\ListEx1\bin\Debug\net8.0\ListEx1.runtimeconfig.json
+C:\Users\Lucas\source\repos\ListEx1\bin\Debug\net8.0\ListEx1.dll
+C:\Users\Lucas\source\repos\ListEx1\bin\Debug\net8.0\ListEx1.pdb
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\ListEx1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\ListEx1.AssemblyInfoInputs.cache
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\ListEx1.AssemblyInfo.cs
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\ListEx1.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\ListEx1.dll
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\refint\ListEx1.dll
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\ListEx1.pdb
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\ListEx1.genruntimeconfig.cache
+C:\Users\Lucas\source\repos\ListEx1\obj\Debug\net8.0\ref\ListEx1.dll

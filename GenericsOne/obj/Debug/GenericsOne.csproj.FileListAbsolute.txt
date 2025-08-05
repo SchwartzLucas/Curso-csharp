@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\GenericsOne\bin\Debug\GenericsOne.exe.config
+C:\Users\Lucas\source\repos\GenericsOne\bin\Debug\GenericsOne.exe
+C:\Users\Lucas\source\repos\GenericsOne\bin\Debug\GenericsOne.pdb
+C:\Users\Lucas\source\repos\GenericsOne\obj\Debug\GenericsOne.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\GenericsOne\obj\Debug\GenericsOne.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\GenericsOne\obj\Debug\GenericsOne.exe
+C:\Users\Lucas\source\repos\GenericsOne\obj\Debug\GenericsOne.pdb
+C:\Users\Lucas\source\repos\GenericsOne\obj\Debug\GenericsOne.exe.config

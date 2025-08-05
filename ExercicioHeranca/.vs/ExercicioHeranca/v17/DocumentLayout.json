@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lucas\\source\\repos\\ExercicioHeranca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBC63BF1-1698-4FEF-95A2-7500C97B7C72}|ExercicioHeranca.csproj|c:\\users\\lucas\\source\\repos\\exercicioheranca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBC63BF1-1698-4FEF-95A2-7500C97B7C72}|ExercicioHeranca.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBC63BF1-1698-4FEF-95A2-7500C97B7C72}|ExercicioHeranca.csproj|c:\\users\\lucas\\source\\repos\\exercicioheranca\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBC63BF1-1698-4FEF-95A2-7500C97B7C72}|ExercicioHeranca.csproj|solutionrelative:entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBC63BF1-1698-4FEF-95A2-7500C97B7C72}|ExercicioHeranca.csproj|c:\\users\\lucas\\source\\repos\\exercicioheranca\\entities\\outsourceemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBC63BF1-1698-4FEF-95A2-7500C97B7C72}|ExercicioHeranca.csproj|solutionrelative:entities\\outsourceemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OutsourceEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioHeranca\\Entities\\OutsourceEmployee.cs",
+              "RelativeDocumentMoniker": "Entities\\OutsourceEmployee.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioHeranca\\Entities\\OutsourceEmployee.cs",
+              "RelativeToolTip": "Entities\\OutsourceEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T17:14:33.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioHeranca\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioHeranca\\Entities\\Employee.cs",
+              "RelativeToolTip": "Entities\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T17:14:32.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioHeranca\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioHeranca\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T17:09:18.019Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\ExercicioInterfaces\bin\Debug\ExercicioInterfaces.exe.config
+C:\Users\Lucas\source\repos\ExercicioInterfaces\bin\Debug\ExercicioInterfaces.exe
+C:\Users\Lucas\source\repos\ExercicioInterfaces\bin\Debug\ExercicioInterfaces.pdb
+C:\Users\Lucas\source\repos\ExercicioInterfaces\obj\Debug\ExercicioInterfaces.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ExercicioInterfaces\obj\Debug\ExercicioInterfaces.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioInterfaces\obj\Debug\ExercicioInterfaces.exe
+C:\Users\Lucas\source\repos\ExercicioInterfaces\obj\Debug\ExercicioInterfaces.pdb
+C:\Users\Lucas\source\repos\ExercicioInterfaces\obj\Debug\ExercicioInterfaces.exe.config

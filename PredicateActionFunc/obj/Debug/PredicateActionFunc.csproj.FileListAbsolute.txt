@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\PredicateActionFunc\bin\Debug\PredicateActionFunc.exe.config
+C:\Users\Lucas\source\repos\PredicateActionFunc\bin\Debug\PredicateActionFunc.exe
+C:\Users\Lucas\source\repos\PredicateActionFunc\bin\Debug\PredicateActionFunc.pdb
+C:\Users\Lucas\source\repos\PredicateActionFunc\obj\Debug\PredicateActionFunc.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\PredicateActionFunc\obj\Debug\PredicateActionFunc.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\PredicateActionFunc\obj\Debug\PredicateActionFunc.exe
+C:\Users\Lucas\source\repos\PredicateActionFunc\obj\Debug\PredicateActionFunc.pdb
+C:\Users\Lucas\source\repos\PredicateActionFunc\obj\Debug\PredicateActionFunc.exe.config

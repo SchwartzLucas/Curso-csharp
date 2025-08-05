@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\ExercicioException\bin\Debug\ExercicioException.exe.config
+C:\Users\Lucas\source\repos\ExercicioException\bin\Debug\ExercicioException.exe
+C:\Users\Lucas\source\repos\ExercicioException\bin\Debug\ExercicioException.pdb
+C:\Users\Lucas\source\repos\ExercicioException\obj\Debug\ExercicioException.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ExercicioException\obj\Debug\ExercicioException.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioException\obj\Debug\ExercicioException.exe
+C:\Users\Lucas\source\repos\ExercicioException\obj\Debug\ExercicioException.pdb
+C:\Users\Lucas\source\repos\ExercicioException\obj\Debug\ExercicioException.exe.config

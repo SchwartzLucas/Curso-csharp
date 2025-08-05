@@ -1,0 +1,14 @@
+C:\Users\Lucas\source\repos\ExercicioEnumComp\bin\Debug\net8.0\ExercicioEnumComp.exe
+C:\Users\Lucas\source\repos\ExercicioEnumComp\bin\Debug\net8.0\ExercicioEnumComp.deps.json
+C:\Users\Lucas\source\repos\ExercicioEnumComp\bin\Debug\net8.0\ExercicioEnumComp.runtimeconfig.json
+C:\Users\Lucas\source\repos\ExercicioEnumComp\bin\Debug\net8.0\ExercicioEnumComp.dll
+C:\Users\Lucas\source\repos\ExercicioEnumComp\bin\Debug\net8.0\ExercicioEnumComp.pdb
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\ExercicioEnumComp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\ExercicioEnumComp.AssemblyInfoInputs.cache
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\ExercicioEnumComp.AssemblyInfo.cs
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\ExercicioEnumComp.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\ExercicioEnumComp.dll
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\refint\ExercicioEnumComp.dll
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\ExercicioEnumComp.pdb
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\ExercicioEnumComp.genruntimeconfig.cache
+C:\Users\Lucas\source\repos\ExercicioEnumComp\obj\Debug\net8.0\ref\ExercicioEnumComp.dll

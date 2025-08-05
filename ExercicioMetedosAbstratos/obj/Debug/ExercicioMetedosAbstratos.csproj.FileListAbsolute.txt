@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\ExercicioMetedosAbstratos\bin\Debug\ExercicioMetedosAbstratos.exe.config
+C:\Users\Lucas\source\repos\ExercicioMetedosAbstratos\bin\Debug\ExercicioMetedosAbstratos.exe
+C:\Users\Lucas\source\repos\ExercicioMetedosAbstratos\bin\Debug\ExercicioMetedosAbstratos.pdb
+C:\Users\Lucas\source\repos\ExercicioMetedosAbstratos\obj\Debug\ExercicioMetedosAbstratos.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ExercicioMetedosAbstratos\obj\Debug\ExercicioMetedosAbstratos.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioMetedosAbstratos\obj\Debug\ExercicioMetedosAbstratos.exe
+C:\Users\Lucas\source\repos\ExercicioMetedosAbstratos\obj\Debug\ExercicioMetedosAbstratos.pdb
+C:\Users\Lucas\source\repos\ExercicioMetedosAbstratos\obj\Debug\ExercicioMetedosAbstratos.exe.config

@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\ExercicioHeranca\bin\Debug\ExercicioHeranca.exe.config
+C:\Users\Lucas\source\repos\ExercicioHeranca\bin\Debug\ExercicioHeranca.exe
+C:\Users\Lucas\source\repos\ExercicioHeranca\bin\Debug\ExercicioHeranca.pdb
+C:\Users\Lucas\source\repos\ExercicioHeranca\obj\Debug\ExercicioHeranca.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\ExercicioHeranca\obj\Debug\ExercicioHeranca.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioHeranca\obj\Debug\ExercicioHeranca.exe
+C:\Users\Lucas\source\repos\ExercicioHeranca\obj\Debug\ExercicioHeranca.pdb
+C:\Users\Lucas\source\repos\ExercicioHeranca\obj\Debug\ExercicioHeranca.exe.config

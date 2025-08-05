@@ -1,0 +1,14 @@
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\Enumerate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\Enumerate.AssemblyInfoInputs.cache
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\Enumerate.AssemblyInfo.cs
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\Enumerate.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\Enumerate\bin\Debug\net8.0\Enumerate.exe
+C:\Users\Lucas\source\repos\Enumerate\bin\Debug\net8.0\Enumerate.deps.json
+C:\Users\Lucas\source\repos\Enumerate\bin\Debug\net8.0\Enumerate.runtimeconfig.json
+C:\Users\Lucas\source\repos\Enumerate\bin\Debug\net8.0\Enumerate.dll
+C:\Users\Lucas\source\repos\Enumerate\bin\Debug\net8.0\Enumerate.pdb
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\Enumerate.dll
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\refint\Enumerate.dll
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\Enumerate.pdb
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\Enumerate.genruntimeconfig.cache
+C:\Users\Lucas\source\repos\Enumerate\obj\Debug\net8.0\ref\Enumerate.dll

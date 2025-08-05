@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D72DDA4D-A5B0-45A5-9DC2-E30ED56F4709}|ExercicioMetedosAbstratos.csproj|c:\\users\\lucas\\source\\repos\\exerciciometedosabstratos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72DDA4D-A5B0-45A5-9DC2-E30ED56F4709}|ExercicioMetedosAbstratos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72DDA4D-A5B0-45A5-9DC2-E30ED56F4709}|ExercicioMetedosAbstratos.csproj|c:\\users\\lucas\\source\\repos\\exerciciometedosabstratos\\entities\\cnpjtax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72DDA4D-A5B0-45A5-9DC2-E30ED56F4709}|ExercicioMetedosAbstratos.csproj|solutionrelative:entities\\cnpjtax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72DDA4D-A5B0-45A5-9DC2-E30ED56F4709}|ExercicioMetedosAbstratos.csproj|c:\\users\\lucas\\source\\repos\\exerciciometedosabstratos\\entities\\cpftax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72DDA4D-A5B0-45A5-9DC2-E30ED56F4709}|ExercicioMetedosAbstratos.csproj|solutionrelative:entities\\cpftax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72DDA4D-A5B0-45A5-9DC2-E30ED56F4709}|ExercicioMetedosAbstratos.csproj|c:\\users\\lucas\\source\\repos\\exerciciometedosabstratos\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72DDA4D-A5B0-45A5-9DC2-E30ED56F4709}|ExercicioMetedosAbstratos.csproj|solutionrelative:entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\Entities\\Person.cs",
+              "RelativeDocumentMoniker": "Entities\\Person.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\Entities\\Person.cs",
+              "RelativeToolTip": "Entities\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T18:33:16.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CnpjTax.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\Entities\\CnpjTax.cs",
+              "RelativeDocumentMoniker": "Entities\\CnpjTax.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\Entities\\CnpjTax.cs",
+              "RelativeToolTip": "Entities\\CnpjTax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T18:30:15.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CpfTax.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\Entities\\CpfTax.cs",
+              "RelativeDocumentMoniker": "Entities\\CpfTax.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\Entities\\CpfTax.cs",
+              "RelativeToolTip": "Entities\\CpfTax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T18:30:04.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Lucas\\source\\repos\\ExercicioMetedosAbstratos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwCIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T18:28:25.175Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

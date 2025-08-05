@@ -1,0 +1,8 @@
+C:\Users\Lucas\source\repos\BlockClass\bin\Debug\BlockClass.exe.config
+C:\Users\Lucas\source\repos\BlockClass\bin\Debug\BlockClass.exe
+C:\Users\Lucas\source\repos\BlockClass\bin\Debug\BlockClass.pdb
+C:\Users\Lucas\source\repos\BlockClass\obj\Debug\BlockClass.csproj.AssemblyReference.cache
+C:\Users\Lucas\source\repos\BlockClass\obj\Debug\BlockClass.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\BlockClass\obj\Debug\BlockClass.exe
+C:\Users\Lucas\source\repos\BlockClass\obj\Debug\BlockClass.pdb
+C:\Users\Lucas\source\repos\BlockClass\obj\Debug\BlockClass.exe.config

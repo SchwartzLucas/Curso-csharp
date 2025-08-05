@@ -1,0 +1,14 @@
+C:\Users\Lucas\source\repos\DateTime\bin\Debug\net8.0\DateTime.exe
+C:\Users\Lucas\source\repos\DateTime\bin\Debug\net8.0\DateTime.deps.json
+C:\Users\Lucas\source\repos\DateTime\bin\Debug\net8.0\DateTime.runtimeconfig.json
+C:\Users\Lucas\source\repos\DateTime\bin\Debug\net8.0\DateTime.dll
+C:\Users\Lucas\source\repos\DateTime\bin\Debug\net8.0\DateTime.pdb
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\DateTime.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\DateTime.AssemblyInfoInputs.cache
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\DateTime.AssemblyInfo.cs
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\DateTime.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\DateTime.dll
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\refint\DateTime.dll
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\DateTime.pdb
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\DateTime.genruntimeconfig.cache
+C:\Users\Lucas\source\repos\DateTime\obj\Debug\net8.0\ref\DateTime.dll

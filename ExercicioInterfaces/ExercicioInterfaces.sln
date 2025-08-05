@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36119.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExercicioInterfaces", "ExercicioInterfaces.csproj", "{051C465B-6D1A-40ED-8AF1-6DBF1C69264C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{051C465B-6D1A-40ED-8AF1-6DBF1C69264C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{051C465B-6D1A-40ED-8AF1-6DBF1C69264C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{051C465B-6D1A-40ED-8AF1-6DBF1C69264C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{051C465B-6D1A-40ED-8AF1-6DBF1C69264C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55F96BDC-F5F3-4F04-84D0-02349EE24F6D}
+	EndGlobalSection
+EndGlobal

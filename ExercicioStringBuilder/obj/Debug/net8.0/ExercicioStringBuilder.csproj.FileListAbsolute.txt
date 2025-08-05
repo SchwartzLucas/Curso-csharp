@@ -1,0 +1,14 @@
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\bin\Debug\net8.0\ExercicioStringBuilder.exe
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\bin\Debug\net8.0\ExercicioStringBuilder.deps.json
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\bin\Debug\net8.0\ExercicioStringBuilder.runtimeconfig.json
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\bin\Debug\net8.0\ExercicioStringBuilder.dll
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\bin\Debug\net8.0\ExercicioStringBuilder.pdb
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\ExercicioStringBuilder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\ExercicioStringBuilder.AssemblyInfoInputs.cache
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\ExercicioStringBuilder.AssemblyInfo.cs
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\ExercicioStringBuilder.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\ExercicioStringBuilder.dll
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\refint\ExercicioStringBuilder.dll
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\ExercicioStringBuilder.pdb
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\ExercicioStringBuilder.genruntimeconfig.cache
+C:\Users\Lucas\source\repos\ExercicioStringBuilder\obj\Debug\net8.0\ref\ExercicioStringBuilder.dll
